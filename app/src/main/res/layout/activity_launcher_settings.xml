@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".LauncherSettingsActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Favorite Apps"
+        android:textSize="24sp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/set_favorite_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Favorite App 1" />
+
+    <Button
+        android:id="@+id/set_favorite_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Favorite App 2" />
+
+    <Button
+        android:id="@+id/set_favorite_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Favorite App 3" />
+
+    <Button
+        android:id="@+id/set_favorite_4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Favorite App 4" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="App Drawer Style"
+        android:textSize="24sp"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="16dp"/>
+
+    <RadioGroup
+        android:id="@+id/layout_style_radio_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/list_view_radio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="List View"
+            android:textSize="18sp"/>
+
+        <RadioButton
+            android:id="@+id/grid_4_col_radio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4-Column Grid"
+            android:textSize="18sp"/>
+
+        <RadioButton
+            android:id="@+id/grid_5_col_radio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5-Column Grid"
+            android:textSize="18sp"/>
+
+    </RadioGroup>
+
+</LinearLayout>

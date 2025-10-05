@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/pure_black"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:layout_marginTop="28dp">
+
+        <TextView
+            android:id="@+id/dateText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/neon_green"
+            android:fontFamily="@font/monospaced_font"
+            android:textSize="14sp"
+            android:text="FRIDAY, OCT 18 2024" />
+
+        <TextView
+            android:id="@+id/timeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/neon_green"
+            android:fontFamily="@font/monospaced_font"
+
+            android:textSize="28sp"
+
+            android:textStyle="bold"
+            android:layout_marginTop="6dp"
+
+            android:text="06:49:10" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/favRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="64dp">
+
+        <ImageView
+            android:id="@+id/app1"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="12dp"
+            android:src="@drawable/ic_app_placeholder" />
+
+        <ImageView
+            android:id="@+id/app2"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="12dp"
+            android:src="@drawable/ic_app_placeholder" />
+
+        <ImageView
+            android:id="@+id/app3"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="12dp"
+            android:src="@drawable/ic_app_placeholder" />
+
+        <ImageView
+            android:id="@+id/app4"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_margin="12dp"
+            android:src="@drawable/ic_app_placeholder" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/allAppsBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ALL APPS" android:layout_gravity="center"
+        android:layout_marginTop="18dp"
+        android:backgroundTint="#1A1A1A" android:textColor="@color/neon_green" android:fontFamily="@font/monospaced_font"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="24dp">
+
+        <TextView
+            android:id="@+id/ram_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/neon_green"
+            android:fontFamily="@font/monospaced_font"
+            android:textSize="12sp"
+            android:text="RAM: 4.8/8.0 GB" />
+
+        <TextView
+            android:id="@+id/cpu_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/neon_green"
+            android:fontFamily="@font/monospaced_font"
+            android:textSize="12sp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:text="CPU: 34%" />
+
+        <TextView
+            android:id="@+id/storage_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/neon_green"
+            android:fontFamily="@font/monospaced_font"
+            android:textSize="12sp"
+            android:text="STO: 98/256 GB" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/hacker_terminal"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="@font/monospaced_font"
+        android:gravity="top"
+        android:scrollbars="vertical"
+        android:text="> System boot initiated...
+> All modules loaded successfully.
+> UI render complete.
+> Awaiting user input..."
+        android:textColor="@color/neon_green"
+        android:textSize="12sp" />
+
+    <LinearLayout
+        android:id="@+id/dock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="18dp"
+        >
+
+        <ImageView
+            android:id="@+id/phone"
+            style="@style/DockIcon"
+            android:src="@drawable/ic_phone" />
+
+        <ImageView
+            android:id="@+id/message"
+            style="@style/DockIcon"
+            android:src="@drawable/ic_message" />
+
+        <ImageView
+            android:id="@+id/camera"
+            style="@style/DockIcon"
+            android:src="@drawable/ic_camera" />
+
+        <ImageView
+            android:id="@+id/chrome"
+            style="@style/DockIcon"
+            android:src="@drawable/ic_chrome" />
+    </LinearLayout>
+</LinearLayout>
